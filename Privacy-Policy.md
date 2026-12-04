@@ -41,8 +41,8 @@ PrecisEQ 是一款由 yokodev 独立研发的音频数字信号处理（DSP）�
   * **目的、方式与范围**：仅用于在系统通知栏展示前台音频处理服务的实时运行状态及快捷控制入口，不收集任何通知内容。
 * **获取 Wi-Fi 与网络状态权限（`ACCESS_WIFI_STATE` / `ACCESS_NETWORK_STATE`）**：
   * **目的、方式与范围**：`ACCESS_NETWORK_STATE` 用于检查网络连接状态以完成耳机校准曲线更新与支付/统计通信；`ACCESS_WIFI_STATE` 仅在官方国内分发渠道接入支付宝客户端 SDK 时，由支付风控模块在本机检测网络连通性并执行交易反欺诈校验，**绝不用于物理位置定位或周边热点数收集**。
-* **特定应用信息及安装状态检测**：
-  * **目的、方式与范围**：本应用仅在本地检测特定辅助工具（Shizuku，用于高阶音频路由模式）或官方渠道支付客户端（支付宝）是否已安装，以便正常拉起对应工作模式或支付界面；当您主动启用 Shizuku 高阶音频路由模式时，仅在设备本地读取相关音频应用的名称与图标用于白名单/黑名单界面展示与音频路由过滤。**本应用绝不读取、收集或上传您设备上的<b><u>完整软件安装列表</u></b>。**
+* **特定应用安装状态检测**：
+  * **目的、方式与范围**：本应用仅在本地检测特定辅助工具（Shizuku，用于高阶音频路由模式）或官方渠道支付客户端（支付宝）是否已安装，以便正常拉起对应工作模式或支付界面，**绝不读取、收集或上传您设备上的<b><u>完整软件安装列表</u></b>**。
 
 #### 1.2 应用数据统计与基础运行环境信息
 * **目的、方式与范围**：为分析应用功能使用情况与不同设备环境下的兼容性，**仅在您明确同意本政策后**，我们通过第三方统计工具（Firebase Analytics）在本机采集并通过 HTTPS/TLS 加密传输以下信息：<b><u>Android_ID</u></b>、<b><u>应用实例标识</u></b>、设备型号、操作系统版本、应用包名及版本号，以及**去标识化的应用内操作计数事件**（包括页面访问、DSP 功能与音频捕获运行配置使用时长心跳、新用户首次音频捕获流程漏斗计数、免费/高级版用户状态，及自定义配置导入、分享操作的触发次数）。**上述统计绝不采集您的<b><u>音频流</u></b>、自定义 EQ/校准参数内容，亦不会收集或上报分享去向的第三方应用名称或包名。**
@@ -154,8 +154,8 @@ To deliver stable and reliable audio enhancement capabilities, we collect and pr
   * **Purpose, Method & Scope**: Used solely to display the ongoing real-time operational status and quick controls of the foreground audio processing service in your system notification drawer; no notification content is collected.
 * **Wi-Fi & Network State Permissions (`ACCESS_WIFI_STATE` / `ACCESS_NETWORK_STATE`)**:
   * **Purpose, Method & Scope**: `ACCESS_NETWORK_STATE` is used to verify network connectivity for headphone target curve updates, order verification, and analytics; `ACCESS_WIFI_STATE` is used exclusively in the official domestic distribution by the Alipay Client SDK's anti-fraud risk-control module locally to check network connectivity and payment security; **NEVER used for geographic location tracking or nearby hotspot scanning**.
-* **Specific App Info & Installation Checks**:
-  * **Purpose, Method & Scope**: The Application only checks locally whether specific companion utilities (Shizuku for advanced audio routing) or payment apps (Alipay in the official domestic distribution) are installed to launch the corresponding features or checkout flow. When you actively enable Shizuku advanced routing mode, it reads the names and icons of relevant audio apps strictly on-device for whitelist/blacklist UI display and routing filtering. **We NEVER read, collect, or upload your <b><u>complete list of installed applications</u></b>.**
+* **Specific App Installation Checks**:
+  * **Purpose, Method & Scope**: The Application only checks locally whether specific companion utilities (Shizuku for advanced audio routing) or payment apps (Alipay in the official domestic distribution) are installed to launch the corresponding features or checkout flow. **We NEVER read, collect, or upload your <b><u>complete list of installed applications</u></b>.**
 
 #### 1.2 Usage Analytics & Basic Runtime Telemetry
 * **Purpose, Method & Scope**: To understand feature usage and verify runtime compatibility across devices, **strictly after you accept this Policy**, we collect locally and transmit over HTTPS/TLS via **Firebase Analytics**: <b><u>Android_ID</u></b>, <b><u>app instance identifiers</u></b>, device model, OS version, app package name and version, and **de-identified in-app interaction counts** (screen views, DSP feature and capture configuration heartbeat durations, first-time capture funnel counts, Free/Pro tier status, and target curve QR import/share action counts). **We NEVER collect or upload any <b><u>audio streams</u></b>, custom EQ/calibration values, or the names/package names of third-party apps you choose to share to.**
